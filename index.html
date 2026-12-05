@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Ate Daisy ♡</title>
+
+    <meta name="description"
+        content="A little world made just for Ate Daisy. A birthday celebration filled with love, memories, and surprises.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Decorations -->
+    <div class="floating-decorations" aria-hidden="true">
+        <span>♡</span>
+        <span>✿</span>
+        <span>♡</span>
+        <span>✧</span>
+        <span>❀</span>
+        <span>♡</span>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="birthday-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Control -->
+    <button class="music-button" id="musicButton"
+        aria-label="Play or pause music">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <!-- =========================
+         OPENING ENVELOPE
+    ========================== -->
+
+    <section class="opening-screen" id="openingScreen">
+
+        <div class="opening-content">
+
+            <p class="eyebrow">A LITTLE SOMETHING FOR SOMEONE SPECIAL</p>
+
+            <h1>A Letter For <span>Ate Daisy</span></h1>
+
+            <p class="opening-subtitle">
+                A little world made just for you...
+            </p>
+
+            <div class="envelope-container" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-preview">
+                    <span>♡</span>
+                    <p>To someone very special</p>
+                    <small>With love, always.</small>
+                </div>
+
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+
+                <div class="envelope-heart">♡</div>
+
+            </div>
+
+            <button class="primary-button" id="openLetter">
+                Open Your Surprise <i class="fa-solid fa-heart"></i>
+            </button>
+
+            <p class="opening-note">
+                Made with love, especially for you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MAIN WEBSITE
+    ========================== -->
+
+    <main id="mainWebsite" class="hidden">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero section-padding">
+
+            <div class="hero-decoration">✿</div>
+
+            <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+
+            <h1>
+                Happy Birthday,<br>
+                <span>Ate Daisy!</span>
+            </h1>
+
+            <p class="hero-description">
+                Today, we celebrate not just the day you were born,
+                but the beautiful person you have become.
+            </p>
+
+            <div class="hero-image">
+                <img src="Daisy.jpg"
+                    alt="A beautiful picture of Ate Daisy"
+                    onerror="this.src='https://placehold.co/600x700/f4dce5/966d7d?text=A+Photo+of+Ate+Daisy'">
+                <span class="image-decoration">♡</span>
+            </div>
+
+            <p class="hero-caption">
+                A thousand little reasons to celebrate you.
+            </p>
+
+            <a href="#memories" class="scroll-button">
+                Explore your little world
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+
+        </section>
+
+
+        <!-- MEMORIES SECTION -->
+
+        <section class="memories section-padding" id="memories">
+
+            <div class="section-heading">
+                <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+                <h2>Our Beautiful Memories</h2>
+                <p>
+                    Every photograph holds a story,
+                    and every story is worth remembering.
+                </p>
+            </div>
+
+            <div class="memory-grid">
+
+                <div class="memory-card memory-large">
+                    <img src="daisy2.jpg"
+                        alt="A special family memory"
+                        onerror="this.src='https://placehold.co/600x750/f3dce5/966d7d?text=Beautiful+Memory'">
+                    <span>A beautiful moment ♡</span>
+                </div>
+
+                <div class="memory-card">
+                    <img src="daisy3.jpg"
+                        alt="A precious memory"
+                        onerror="this.src='https://placehold.co/500x400/eadff0/966d7d?text=Precious+Memory'">
+                    <span>Forever treasured</span>
+                </div>
+
+                <div class="memory-card">
+                    <img src="daisy4.jpg"
+                        alt="A happy family moment"
+                        onerror="this.src='https://placehold.co/500x400/f4e8d8/966d7d?text=Happy+Moments'">
+                    <span>Little joys</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MOTHERHOOD TRIBUTE -->
+
+        <section class="motherhood section-padding">
+
+            <div class="motherhood-image">
+                <img src="Ashley.jpg"
+                    alt="Ate Daisy with her three children"
+                    onerror="this.src='https://placehold.co/600x700/f0dce5/966d7d?text=Mom+and+Her+Three+Little+Ones'">
+            </div>
+
+            <div class="motherhood-image">
+                <img src="Ashley2.jpg"
+                    alt="Ate Daisy with her three children"
+                    onerror="this.src='https://placehold.co/600x700/f0dce5/966d7d?text=Mom+and+Her+Three+Little+Ones'">
+            </div>
+
+            <div class="motherhood-image">
+                <img src="Arkiel2.jpg"
+                    alt="Ate Daisy with her three children"
+                    onerror="this.src='https://placehold.co/600x700/f0dce5/966d7d?text=Mom+and+Her+Three+Little+Ones'">
+            </div>
+
+            <div class="motherhood-image">
+                <img src="Arkiel.jpg"
+                    alt="Ate Daisy with her three children"
+                    onerror="this.src='https://placehold.co/600x700/f0dce5/966d7d?text=Mom+and+Her+Three+Little+Ones'">
+            </div>
+
+            <div class="motherhood-image">
+                <img src="Aveia.jpg"
+                    alt="Ate Daisy with her three children"
+                    onerror="this.src='https://placehold.co/600x700/f0dce5/966d7d?text=Mom+and+Her+Three+Little+Ones'">
+            </div>
+
+            <div class="motherhood-image">
+                <img src="Aveia2.jpg"
+                    alt="Ate Daisy with her three children"
+                    onerror="this.src='https://placehold.co/600x700/f0dce5/966d7d?text=Mom+and+Her+Three+Little+Ones'">
+            </div>
+
+            <div class="motherhood-content">
+
+                <p class="eyebrow">A LOVE LIKE NO OTHER</p>
+
+                <h2>The Beautiful Mother You Are</h2>
+
+                <p>
+                    Behind every little smile, every warm hug,
+                    and every comforting word is a mother
+                    whose love knows no limits.
+                </p>
+
+                <p>
+                    You have given so much of yourself to the
+                    three little lives who are lucky enough
+                    to call you Mom.
+                </p>
+
+                <p>
+                    But today, we want you to remember
+                    something important:
+                    you deserve love, appreciation,
+                    happiness, and all the beautiful things
+                    life has to offer, too.
+                </p>
+
+                <span class="signature">With so much love, ♡</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- LETTER SECTION -->
+
+        <section class="letter-section section-padding" id="letter">
+
+            <div class="letter-paper">
+
+                <p class="eyebrow">WORDS FROM YOUR YOUNGER SIBLING</p>
+
+                <h2>A Letter Just For You</h2>
+
+                <p>Dear Ate Daisy,</p>
+
+                <p>
+                    Happy birthday, Ate! ♡
+                </p>
+
+                <p>
+                    I may not always express how much you mean
+                    to me, but I hope this little surprise
+                    reminds you that you are deeply loved
+                    and appreciated.
+                </p>
+
+                <p>
+                    Thank you for being my older sister.
+                    Thank you for all the little things,
+                    the memories, and the moments that
+                    have made our lives special.
+                </p>
+
+                <p>
+                    I hope life gives you more reasons
+                    to smile, more opportunities to grow,
+                    and more moments to enjoy the happiness
+                    you deserve.
+                </p>
+
+                <p>
+                    Never forget that before being a mother,
+                    you are also Daisy — someone with dreams,
+                    hopes, and a beautiful life of her own.
+                </p>
+
+                <p>
+                    I love you, Ate. Happy birthday!
+                </p>
+
+                <p class="letter-signature">
+                    Your loving younger sibling ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BIRTHDAY CAKE SECTION -->
+
+        <section class="cake-section section-padding">
+
+            <p class="eyebrow">MAKE A WISH, ATE DAISY</p>
+
+            <h2>A Little Birthday Magic</h2>
+
+            <p>
+                Close your eyes, make a wish,
+                and let this special day bring you happiness.
+            </p>
+
+            <div class="cake-container">
+
+                <div class="cake">
+                    <div class="candle">
+                        <div class="flame" id="flame"></div>
+                    </div>
+
+                    <div class="cake-top"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-bottom"></div>
+                </div>
+
+            </div>
+
+            <button class="primary-button" id="blowCandle">
+                Make a Wish! ♡
+            </button>
+
+            <p id="wishMessage" class="wish-message">
+                Your wish is waiting...
+            </p>
+
+        </section>
+
+
+        <!-- FINAL MESSAGE -->
+
+        <section class="final-section section-padding">
+
+            <div class="final-decoration">✿ ♡ ✿</div>
+
+            <p class="eyebrow">AND BEFORE YOU GO...</p>
+
+            <h2>
+                You Are Loved More<br>
+                Than Words Can Say.
+            </h2>
+
+            <p>
+                May your days be filled with laughter,
+                your heart with peace, and your life
+                with countless beautiful memories.
+            </p>
+
+            <h3>Happy Birthday, Ate Daisy! ♡</h3>
+
+            <p class="final-signature">
+                Made with all my love, just for you.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>Made with ♡ for Ate Daisy</p>
+        <small>A little world made just for you.</small>
+    </footer>
+
+
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+</html>
